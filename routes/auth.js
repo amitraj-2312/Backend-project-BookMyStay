@@ -5,7 +5,7 @@ const jwt = require("jsonwebtoken");
 
 const User = require("../models/User");
 
-const Profile = require("../models/profile");
+const Profile = require("../models/Profile");
 
 //regester Api
 router.post("/register", async (req, res) => {
